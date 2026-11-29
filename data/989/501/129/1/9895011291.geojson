@@ -9,7 +9,19 @@
     "geom:bbox":"46.34174,40.63998,46.34174,40.63998",
     "geom:latitude":40.63998,
     "geom:longitude":46.34174,
+    "gn:admin1_code":"62",
+    "gn:asciiname":"Gizilgaya",
+    "gn:country_code":"AZ",
+    "gn:dem":530,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12068173,
+    "gn:latitude":40.63998,
+    "gn:longitude":46.34174,
+    "gn:modification_date":"2026-06-25",
+    "gn:name":"Gizilgaya",
     "gn:population":900,
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85668209 (G\u0259nc\u0259), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12068173: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12068173"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895011291,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Gizilgaya",
     "wof:parent_id":85668209,
     "wof:placetype":"locality",

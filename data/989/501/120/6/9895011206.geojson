@@ -9,7 +9,19 @@
     "geom:bbox":"46.31522,40.60997,46.31522,40.60997",
     "geom:latitude":40.60997,
     "geom:longitude":46.31522,
+    "gn:admin1_code":"62",
+    "gn:asciiname":"Firuzabad",
+    "gn:country_code":"AZ",
+    "gn:dem":587,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11877082,
+    "gn:latitude":40.60997,
+    "gn:longitude":46.31522,
+    "gn:modification_date":"2026-06-25",
+    "gn:name":"Firuzabad",
     "gn:population":500,
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85668211 (Xanlar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11877082: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11877082"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895011206,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Firuzabad",
     "wof:parent_id":85668211,
     "wof:placetype":"locality",

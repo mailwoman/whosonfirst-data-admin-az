@@ -9,6 +9,18 @@
     "geom:bbox":"48.64117,38.8018,48.64117,38.8018",
     "geom:latitude":38.8018,
     "geom:longitude":48.64117,
+    "gn:admin1_code":"29",
+    "gn:asciiname":"Horavenc",
+    "gn:country_code":"AZ",
+    "gn:dem":299,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11913329,
+    "gn:latitude":38.8018,
+    "gn:longitude":48.64117,
+    "gn:modification_date":"2019-09-06",
+    "gn:name":"Horavenc",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668389 (Lankaran), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11913329: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11913329"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011228,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Horavenc",
     "wof:parent_id":85668389,
     "wof:placetype":"locality",

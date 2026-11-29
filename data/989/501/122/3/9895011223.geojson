@@ -9,6 +9,18 @@
     "geom:bbox":"48.56028,39.04193,48.56028,39.04193",
     "geom:latitude":39.04193,
     "geom:longitude":48.56028,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Yeni Zuvand",
+    "gn:country_code":"AZ",
+    "gn:dem":80,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11913162,
+    "gn:latitude":39.04193,
+    "gn:longitude":48.56028,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Yeni Zuvand",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668397 (Masall\u0131), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11913162: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11913162"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011223,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Yeni Zuvand",
     "wof:parent_id":85668397,
     "wof:placetype":"locality",

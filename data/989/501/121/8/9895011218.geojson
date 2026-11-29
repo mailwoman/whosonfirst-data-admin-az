@@ -9,6 +9,18 @@
     "geom:bbox":"48.60477,39.02346,48.60477,39.02346",
     "geom:latitude":39.02346,
     "geom:longitude":48.60477,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Abasbayli",
+    "gn:country_code":"AZ",
+    "gn:dem":50,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11912719,
+    "gn:latitude":39.02346,
+    "gn:longitude":48.60477,
+    "gn:modification_date":"2019-09-06",
+    "gn:name":"Abasb\u0259yli",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668397 (Masall\u0131), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11912719: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11912719"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011218,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Abasb\u0259yli",
     "wof:parent_id":85668397,
     "wof:placetype":"locality",

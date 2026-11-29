@@ -9,6 +9,18 @@
     "geom:bbox":"47.07493,40.09821,47.07493,40.09821",
     "geom:latitude":40.09821,
     "geom:longitude":47.07493,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Ikinci Baharli",
+    "gn:country_code":"AZ",
+    "gn:dem":183,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11797630,
+    "gn:latitude":40.09821,
+    "gn:longitude":47.07493,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"\u0130kinci Baharl\u0131",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668257 (A\u011fdam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11797630: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11797630"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011160,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"\u0130kinci Baharl\u0131",
     "wof:parent_id":85668257,
     "wof:placetype":"locality",

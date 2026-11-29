@@ -9,7 +9,19 @@
     "geom:bbox":"47.39565,39.57577,47.39565,39.57577",
     "geom:latitude":39.57577,
     "geom:longitude":47.39565,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Beshinji Zobujug",
+    "gn:country_code":"AZ",
+    "gn:dem":239,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919072,
+    "gn:latitude":39.57577,
+    "gn:longitude":47.39565,
+    "gn:modification_date":"2026-06-25",
+    "gn:name":"Beshinji Zobujug",
     "gn:population":1300,
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85668351 (F\u00fczuli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919072: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919072"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895011244,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Beshinji Zobujug",
     "wof:parent_id":85668351,
     "wof:placetype":"locality",

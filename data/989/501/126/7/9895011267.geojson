@@ -9,6 +9,18 @@
     "geom:bbox":"46.89969,39.47584,46.89969,39.47584",
     "geom:latitude":39.47584,
     "geom:longitude":46.89969,
+    "gn:admin1_code":"14",
+    "gn:asciiname":"Yuxari Nusus",
+    "gn:country_code":"AZ",
+    "gn:dem":1299,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11980403,
+    "gn:latitude":39.47584,
+    "gn:longitude":46.89969,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Yuxar\u0131 N\u00fcs\u00fcs",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668323 (C\u0259bray\u0131l), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11980403: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11980403"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011267,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Yuxar\u0131 N\u00fcs\u00fcs",
     "wof:parent_id":85668323,
     "wof:placetype":"locality",

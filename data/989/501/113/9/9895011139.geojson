@@ -9,6 +9,18 @@
     "geom:bbox":"49.49452,40.49838,49.49452,40.49838",
     "geom:latitude":40.49838,
     "geom:longitude":49.49452,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Qobustan",
+    "gn:country_code":"AZ",
+    "gn:dem":105,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11781807,
+    "gn:latitude":40.49838,
+    "gn:longitude":49.49452,
+    "gn:modification_date":"2017-12-11",
+    "gn:name":"Qobustan",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668251 (Ab\u015feron), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11781807: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11781807"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011139,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Qobustan",
     "wof:parent_id":85668251,
     "wof:placetype":"locality",

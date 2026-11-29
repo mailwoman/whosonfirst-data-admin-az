@@ -9,6 +9,18 @@
     "geom:bbox":"49.49925,40.52799,49.49925,40.52799",
     "geom:latitude":40.52799,
     "geom:longitude":49.49925,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Pirakaskul",
+    "gn:country_code":"AZ",
+    "gn:dem":77,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13440200,
+    "gn:latitude":40.52799,
+    "gn:longitude":49.49925,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Pir\u0259k\u0259\u015fk\u00fcl",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668251 (Ab\u015feron), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13440200: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13440200"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011321,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Pir\u0259k\u0259\u015fk\u00fcl",
     "wof:parent_id":85668251,
     "wof:placetype":"locality",

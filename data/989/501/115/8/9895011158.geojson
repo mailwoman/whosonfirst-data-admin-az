@@ -9,6 +9,18 @@
     "geom:bbox":"45.55088,41.13556,45.55088,41.13556",
     "geom:latitude":41.13556,
     "geom:longitude":45.55088,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Fahla Qasabasi",
+    "gn:country_code":"AZ",
+    "gn:dem":305,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11785625,
+    "gn:latitude":41.13556,
+    "gn:longitude":45.55088,
+    "gn:modification_date":"2017-12-11",
+    "gn:name":"F\u0259hl\u0259 Q\u0259s\u0259b\u0259si",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668195 (A\u011fstafa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11785625: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11785625"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011158,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"F\u0259hl\u0259 Q\u0259s\u0259b\u0259si",
     "wof:parent_id":85668195,
     "wof:placetype":"locality",

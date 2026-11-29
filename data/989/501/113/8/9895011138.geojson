@@ -9,6 +9,18 @@
     "geom:bbox":"49.63279,40.4641,49.63279,40.4641",
     "geom:latitude":40.4641,
     "geom:longitude":49.63279,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Musfiqabad",
+    "gn:country_code":"AZ",
+    "gn:dem":97,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11781396,
+    "gn:latitude":40.4641,
+    "gn:longitude":49.63279,
+    "gn:modification_date":"2017-12-11",
+    "gn:name":"M\u00fc\u015ffiqabad",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668249 (Bak\u0131), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11781396: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11781396"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011138,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"M\u00fc\u015ffiqabad",
     "wof:parent_id":85668249,
     "wof:placetype":"locality",

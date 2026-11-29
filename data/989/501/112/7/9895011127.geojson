@@ -9,6 +9,18 @@
     "geom:bbox":"48.73058,41.70647,48.73058,41.70647",
     "geom:latitude":41.70647,
     "geom:longitude":48.73058,
+    "gn:admin1_code":"60",
+    "gn:asciiname":"Kendberi-Seidlyar",
+    "gn:country_code":"AZ",
+    "gn:dem":-9,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":585109,
+    "gn:latitude":41.70647,
+    "gn:longitude":48.73058,
+    "gn:modification_date":"2013-10-04",
+    "gn:name":"Kendberi-Seidlyar",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668591 (Xa\u00e7maz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 585109: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/585109"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011127,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Kendberi-Seidlyar",
     "wof:parent_id":85668591,
     "wof:placetype":"locality",

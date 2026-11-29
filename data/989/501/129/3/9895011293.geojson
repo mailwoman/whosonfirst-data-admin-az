@@ -9,6 +9,18 @@
     "geom:bbox":"46.9562,39.27151,46.9562,39.27151",
     "geom:latitude":39.27151,
     "geom:longitude":46.9562,
+    "gn:admin1_code":"14",
+    "gn:asciiname":"Qosabulaq",
+    "gn:country_code":"AZ",
+    "gn:dem":323,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12080988,
+    "gn:latitude":39.27151,
+    "gn:longitude":46.9562,
+    "gn:modification_date":"2019-09-07",
+    "gn:name":"Qo\u015fabulaq",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668323 (C\u0259bray\u0131l), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12080988: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12080988"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011293,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Qo\u015fabulaq",
     "wof:parent_id":85668323,
     "wof:placetype":"locality",
