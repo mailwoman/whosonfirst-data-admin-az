@@ -9,6 +9,18 @@
     "geom:bbox":"47.00523,39.40896,47.00523,39.40896",
     "geom:latitude":39.40896,
     "geom:longitude":47.00523,
+    "gn:admin1_code":"14",
+    "gn:asciiname":"Xubyarli",
+    "gn:country_code":"AZ",
+    "gn:dem":674,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11980412,
+    "gn:latitude":39.40896,
+    "gn:longitude":47.00523,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Xubyarl\u0131",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668611 (Xocav\u0259nd), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11980412: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11980412"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011272,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Xubyarl\u0131",
     "wof:parent_id":85668611,
     "wof:placetype":"locality",

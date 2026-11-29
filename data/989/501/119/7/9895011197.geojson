@@ -9,6 +9,18 @@
     "geom:bbox":"46.77484,39.41789,46.77484,39.41789",
     "geom:latitude":39.41789,
     "geom:longitude":46.77484,
+    "gn:admin1_code":"14",
+    "gn:asciiname":"Xanagabulaq",
+    "gn:country_code":"AZ",
+    "gn:dem":1244,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11863941,
+    "gn:latitude":39.41789,
+    "gn:longitude":46.77484,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Xana\u011fabulaq",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668323 (C\u0259bray\u0131l), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11863941: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11863941"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011197,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Xana\u011fabulaq",
     "wof:parent_id":85668323,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"48.7245,41.04742,48.7245,41.04742",
     "geom:latitude":41.04742,
     "geom:longitude":48.7245,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Gyumyurdekhnya",
+    "gn:country_code":"AZ",
+    "gn:dem":745,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":586385,
+    "gn:latitude":41.04742,
+    "gn:longitude":48.7245,
+    "gn:modification_date":"2015-01-07",
+    "gn:name":"Gyumyurdekhnya",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668571 (Quba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 586385: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/586385"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011131,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Gyumyurdekhnya",
     "wof:parent_id":85668571,
     "wof:placetype":"locality",

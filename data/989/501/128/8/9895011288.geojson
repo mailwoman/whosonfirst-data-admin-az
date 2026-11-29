@@ -9,6 +9,18 @@
     "geom:bbox":"47.2239,39.46862,47.2239,39.46862",
     "geom:latitude":39.46862,
     "geom:longitude":47.2239,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Hungutlu",
+    "gn:country_code":"AZ",
+    "gn:dem":306,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12055346,
+    "gn:latitude":39.46862,
+    "gn:longitude":47.2239,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"H\u00fcng\u00fctl\u00fc",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668351 (F\u00fczuli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12055346: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12055346"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011288,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"H\u00fcng\u00fctl\u00fc",
     "wof:parent_id":85668351,
     "wof:placetype":"locality",

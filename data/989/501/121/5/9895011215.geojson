@@ -9,6 +9,18 @@
     "geom:bbox":"48.36179,40.58628,48.36179,40.58628",
     "geom:latitude":40.58628,
     "geom:longitude":48.36179,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Elabad",
+    "gn:country_code":"AZ",
+    "gn:dem":235,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11912594,
+    "gn:latitude":40.58628,
+    "gn:longitude":48.36179,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Elabad",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668289 (A\u011fsu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11912594: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11912594"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011215,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Elabad",
     "wof:parent_id":85668289,
     "wof:placetype":"locality",

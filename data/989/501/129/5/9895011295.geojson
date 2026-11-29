@@ -9,6 +9,18 @@
     "geom:bbox":"48.13523,38.90668,48.13523,38.90668",
     "geom:latitude":38.90668,
     "geom:longitude":48.13523,
+    "gn:admin1_code":"43",
+    "gn:asciiname":"Arvarazcay",
+    "gn:country_code":"AZ",
+    "gn:dem":1073,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12081090,
+    "gn:latitude":38.90668,
+    "gn:longitude":48.13523,
+    "gn:modification_date":"2019-09-07",
+    "gn:name":"Arv\u0259raz\u00e7ay",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668497 (Yard\u0131ml\u0131), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12081090: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12081090"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011295,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Arv\u0259raz\u00e7ay",
     "wof:parent_id":85668497,
     "wof:placetype":"locality",

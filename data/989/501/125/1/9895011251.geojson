@@ -9,6 +9,18 @@
     "geom:bbox":"48.945,39.99264,48.945,39.99264",
     "geom:latitude":39.99264,
     "geom:longitude":48.945,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Baliqci",
+    "gn:country_code":"AZ",
+    "gn:dem":-7,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919115,
+    "gn:latitude":39.99264,
+    "gn:longitude":48.945,
+    "gn:modification_date":"2019-09-06",
+    "gn:name":"Bal\u0131qc\u0131",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668293 (Hajigabul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919115: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919115"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011251,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Bal\u0131qc\u0131",
     "wof:parent_id":85668293,
     "wof:placetype":"locality",

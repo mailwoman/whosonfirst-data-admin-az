@@ -9,6 +9,18 @@
     "geom:bbox":"46.52761,39.64117,46.52761,39.64117",
     "geom:latitude":39.64117,
     "geom:longitude":46.52761,
+    "gn:admin1_code":"28",
+    "gn:asciiname":"Baylik",
+    "gn:country_code":"AZ",
+    "gn:dem":871,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12081638,
+    "gn:latitude":39.64117,
+    "gn:longitude":46.52761,
+    "gn:modification_date":"2019-09-07",
+    "gn:name":"B\u0259ylik",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668621 (Lankaran), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12081638: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12081638"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011298,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"B\u0259ylik",
     "wof:parent_id":85668621,
     "wof:placetype":"locality",

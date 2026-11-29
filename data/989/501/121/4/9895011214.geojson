@@ -9,6 +9,18 @@
     "geom:bbox":"48.62853,39.88914,48.62853,39.88914",
     "geom:latitude":39.88914,
     "geom:longitude":48.62853,
+    "gn:admin1_code":"45",
+    "gn:asciiname":"Colpi",
+    "gn:country_code":"AZ",
+    "gn:dem":-18,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11912478,
+    "gn:latitude":39.88914,
+    "gn:longitude":48.62853,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"\u00c7olp\u0131",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668433 (Saatl\u0131), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11912478: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11912478"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011214,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"\u00c7olp\u0131",
     "wof:parent_id":85668433,
     "wof:placetype":"locality",

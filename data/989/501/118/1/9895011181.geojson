@@ -9,6 +9,18 @@
     "geom:bbox":"46.61356,39.77004,46.61356,39.77004",
     "geom:latitude":39.77004,
     "geom:longitude":46.61356,
+    "gn:admin1_code":"55",
+    "gn:asciiname":"Imanlar",
+    "gn:country_code":"AZ",
+    "gn:dem":1599,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11803145,
+    "gn:latitude":39.77004,
+    "gn:longitude":46.61356,
+    "gn:modification_date":"2019-09-06",
+    "gn:name":"\u0130manlar",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668643 (\u015eu\u015fa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11803145: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11803145"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011181,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"\u0130manlar",
     "wof:parent_id":85668643,
     "wof:placetype":"locality",

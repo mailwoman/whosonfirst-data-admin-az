@@ -9,6 +9,18 @@
     "geom:bbox":"46.17907,40.80941,46.17907,40.80941",
     "geom:latitude":40.80941,
     "geom:longitude":46.17907,
+    "gn:admin1_code":"51",
+    "gn:asciiname":"Qarabaglar",
+    "gn:country_code":"AZ",
+    "gn:dem":309,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11863782,
+    "gn:latitude":40.80941,
+    "gn:longitude":46.17907,
+    "gn:modification_date":"2019-07-13",
+    "gn:name":"Qaraba\u011flar",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668233 (\u015e\u0259mkir), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11863782: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11863782"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011194,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Qaraba\u011flar",
     "wof:parent_id":85668233,
     "wof:placetype":"locality",

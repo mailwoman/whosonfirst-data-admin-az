@@ -9,6 +9,18 @@
     "geom:bbox":"46.71907,39.05992,46.71907,39.05992",
     "geom:latitude":39.05992,
     "geom:longitude":46.71907,
+    "gn:admin1_code":"69",
+    "gn:asciiname":"Tatar",
+    "gn:country_code":"AZ",
+    "gn:dem":362,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11980299,
+    "gn:latitude":39.05992,
+    "gn:longitude":46.71907,
+    "gn:modification_date":"2026-01-23",
+    "gn:name":"Tatar",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668659 (Z\u0259ngilan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11980299: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11980299"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011266,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Tatar",
     "wof:parent_id":85668659,
     "wof:placetype":"locality",

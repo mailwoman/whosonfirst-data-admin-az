@@ -9,6 +9,18 @@
     "geom:bbox":"46.01259,40.10008,46.01259,40.10008",
     "geom:latitude":40.10008,
     "geom:longitude":46.01259,
+    "gn:admin1_code":"26",
+    "gn:asciiname":"Kaha",
+    "gn:country_code":"AZ",
+    "gn:dem":1936,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11864225,
+    "gn:latitude":40.10008,
+    "gn:longitude":46.01259,
+    "gn:modification_date":"2018-05-12",
+    "gn:name":"Kaha",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668221 (K\u0259lb\u0259c\u0259r), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11864225: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11864225"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011203,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Kaha",
     "wof:parent_id":85668221,
     "wof:placetype":"locality",

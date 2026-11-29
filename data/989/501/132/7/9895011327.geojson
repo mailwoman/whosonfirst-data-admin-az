@@ -9,6 +9,18 @@
     "geom:bbox":"47.79609,40.49929,47.79609,40.49929",
     "geom:latitude":40.49929,
     "geom:longitude":47.79609,
+    "gn:admin1_code":"59",
+    "gn:asciiname":"Pirkand",
+    "gn:country_code":"AZ",
+    "gn:dem":4,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13443011,
+    "gn:latitude":40.49929,
+    "gn:longitude":47.79609,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Pirk\u0259nd",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668475 (Ucar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13443011: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13443011"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011327,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Pirk\u0259nd",
     "wof:parent_id":85668475,
     "wof:placetype":"locality",

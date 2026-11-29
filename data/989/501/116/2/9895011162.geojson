@@ -9,6 +9,18 @@
     "geom:bbox":"47.1697,40.43317,47.1697,40.43317",
     "geom:latitude":40.43317,
     "geom:longitude":47.1697,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Bala Arablar",
+    "gn:country_code":"AZ",
+    "gn:dem":44,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11797650,
+    "gn:latitude":40.43317,
+    "gn:longitude":47.1697,
+    "gn:modification_date":"2018-01-12",
+    "gn:name":"Bala \u018fr\u0259bl\u0259r",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668303 (B\u0259rd\u0259), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11797650: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11797650"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011162,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Bala \u018fr\u0259bl\u0259r",
     "wof:parent_id":85668303,
     "wof:placetype":"locality",

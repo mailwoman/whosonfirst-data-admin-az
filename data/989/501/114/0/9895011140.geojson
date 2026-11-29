@@ -9,6 +9,18 @@
     "geom:bbox":"48.59235,38.76142,48.59235,38.76142",
     "geom:latitude":38.76142,
     "geom:longitude":48.59235,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"Hamarmesa",
+    "gn:country_code":"AZ",
+    "gn:dem":359,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11783659,
+    "gn:latitude":38.76142,
+    "gn:longitude":48.59235,
+    "gn:modification_date":"2017-12-11",
+    "gn:name":"Hamarme\u015f\u0259",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668403 (Lerik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11783659: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11783659"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011140,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Hamarme\u015f\u0259",
     "wof:parent_id":85668403,
     "wof:placetype":"locality",

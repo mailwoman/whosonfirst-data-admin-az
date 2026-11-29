@@ -9,6 +9,18 @@
     "geom:bbox":"48.78778,41.03,48.78778,41.03",
     "geom:latitude":41.03,
     "geom:longitude":48.78778,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Khaltandekhnya",
+    "gn:country_code":"AZ",
+    "gn:dem":583,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":585981,
+    "gn:latitude":41.03,
+    "gn:longitude":48.78778,
+    "gn:modification_date":"2016-08-03",
+    "gn:name":"Khaltandekhnya",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668339 (D\u0259v\u0259\u00e7i), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 585981: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/585981"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011129,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Khaltandekhnya",
     "wof:parent_id":85668339,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"48.63661,39.05352,48.63661,39.05352",
     "geom:latitude":39.05352,
     "geom:longitude":48.63661,
+    "gn:admin1_code":"32",
+    "gn:asciiname":"Boyuk Xocavar",
+    "gn:country_code":"AZ",
+    "gn:dem":8,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11912795,
+    "gn:latitude":39.05352,
+    "gn:longitude":48.63661,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"B\u00f6y\u00fck Xocavar",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668397 (Masall\u0131), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11912795: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11912795"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011220,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"B\u00f6y\u00fck Xocavar",
     "wof:parent_id":85668397,
     "wof:placetype":"locality",

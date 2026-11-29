@@ -9,6 +9,18 @@
     "geom:bbox":"46.95821,39.98038,46.95821,39.98038",
     "geom:latitude":39.98038,
     "geom:longitude":46.95821,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Qullar",
+    "gn:country_code":"AZ",
+    "gn:dem":344,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12055226,
+    "gn:latitude":39.98038,
+    "gn:longitude":46.95821,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"Qullar",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668257 (A\u011fdam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12055226: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12055226"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011282,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Qullar",
     "wof:parent_id":85668257,
     "wof:placetype":"locality",

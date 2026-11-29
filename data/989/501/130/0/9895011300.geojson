@@ -9,6 +9,18 @@
     "geom:bbox":"48.26277,39.57956,48.26277,39.57956",
     "geom:latitude":39.57956,
     "geom:longitude":48.26277,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Arazbari",
+    "gn:country_code":"AZ",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12086481,
+    "gn:latitude":39.57956,
+    "gn:longitude":48.26277,
+    "gn:modification_date":"2019-09-07",
+    "gn:name":"Arazbar\u0131",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668317 (Bil\u0259suvar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12086481: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12086481"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011300,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Arazbar\u0131",
     "wof:parent_id":85668317,
     "wof:placetype":"locality",

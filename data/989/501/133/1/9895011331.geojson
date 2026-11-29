@@ -9,6 +9,18 @@
     "geom:bbox":"46.09336,40.5902,46.09336,40.5902",
     "geom:latitude":40.5902,
     "geom:longitude":46.09336,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Shadakh",
+    "gn:country_code":"AZ",
+    "gn:dem":1358,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13665013,
+    "gn:latitude":40.5902,
+    "gn:longitude":46.09336,
+    "gn:modification_date":"2026-06-26",
+    "gn:name":"Shadakh",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668199 (Da\u015fk\u0259s\u0259n), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13665013: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13665013"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011331,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Shadakh",
     "wof:parent_id":85668199,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"46.82868,39.38611,46.82868,39.38611",
     "geom:latitude":39.38611,
     "geom:longitude":46.82868,
+    "gn:admin1_code":"14",
+    "gn:asciiname":"Calabilar",
+    "gn:country_code":"AZ",
+    "gn:dem":902,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12055327,
+    "gn:latitude":39.38611,
+    "gn:longitude":46.82868,
+    "gn:modification_date":"2019-06-08",
+    "gn:name":"\u00c7\u0259l\u0259bil\u0259r",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668323 (C\u0259bray\u0131l), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12055327: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12055327"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011285,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"\u00c7\u0259l\u0259bil\u0259r",
     "wof:parent_id":85668323,
     "wof:placetype":"locality",

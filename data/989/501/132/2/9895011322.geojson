@@ -9,6 +9,18 @@
     "geom:bbox":"48.53446,38.66952,48.53446,38.66952",
     "geom:latitude":38.66952,
     "geom:longitude":48.53446,
+    "gn:admin1_code":"31",
+    "gn:asciiname":"Qalabin",
+    "gn:country_code":"AZ",
+    "gn:dem":1390,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13440289,
+    "gn:latitude":38.66952,
+    "gn:longitude":48.53446,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Q\u0259l\u0259bin",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668403 (Lerik), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13440289: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13440289"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011322,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Q\u0259l\u0259bin",
     "wof:parent_id":85668403,
     "wof:placetype":"locality",

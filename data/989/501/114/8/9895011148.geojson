@@ -9,6 +9,18 @@
     "geom:bbox":"48.79559,38.67888,48.79559,38.67888",
     "geom:latitude":38.67888,
     "geom:longitude":48.79559,
+    "gn:admin1_code":"29",
+    "gn:asciiname":"Mogonojoba",
+    "gn:country_code":"AZ",
+    "gn:dem":3,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11783717,
+    "gn:latitude":38.67888,
+    "gn:longitude":48.79559,
+    "gn:modification_date":"2017-12-11",
+    "gn:name":"Mo\u011fonojoba",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668389 (Lankaran), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11783717: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11783717"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011148,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Mo\u011fonojoba",
     "wof:parent_id":85668389,
     "wof:placetype":"locality",

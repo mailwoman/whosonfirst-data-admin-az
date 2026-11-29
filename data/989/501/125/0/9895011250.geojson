@@ -9,6 +9,18 @@
     "geom:bbox":"46.94406,40.50773,46.94406,40.50773",
     "geom:latitude":40.50773,
     "geom:longitude":46.94406,
+    "gn:admin1_code":"21",
+    "gn:asciiname":"Alirzali",
+    "gn:country_code":"AZ",
+    "gn:dem":116,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11919085,
+    "gn:latitude":40.50773,
+    "gn:longitude":46.94406,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"\u018flirzal\u0131",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668215 (Goranboy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11919085: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11919085"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011250,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"\u018flirzal\u0131",
     "wof:parent_id":85668215,
     "wof:placetype":"locality",

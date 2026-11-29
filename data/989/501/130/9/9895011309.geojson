@@ -9,6 +9,18 @@
     "geom:bbox":"46.01802,40.15249,46.01802,40.15249",
     "geom:latitude":40.15249,
     "geom:longitude":46.01802,
+    "gn:admin1_code":"26",
+    "gn:asciiname":"Alcali",
+    "gn:country_code":"AZ",
+    "gn:dem":2106,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13414404,
+    "gn:latitude":40.15249,
+    "gn:longitude":46.01802,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Al\u00e7al\u0131",
+    "gn:timezone":"Asia/Baku",
     "iso:country":"AZ",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668221 (K\u0259lb\u0259c\u0259r), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13414404: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13414404"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011309,
-    "wof:lastmodified":1795735069,
+    "wof:lastmodified":1795932355,
     "wof:name":"Al\u00e7al\u0131",
     "wof:parent_id":85668221,
     "wof:placetype":"locality",
